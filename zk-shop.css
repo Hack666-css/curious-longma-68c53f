@@ -1,0 +1,895 @@
+*::selection{
+  background-color: black;
+  color: orange;
+}
+/*Ordinateur et Télevision*/
+@media screen and (min-width: 1001px) and (max-width: 1600px){
+  *{
+    box-sizing: border-box;
+  }
+
+  body{
+  background-color: #001828;
+  padding: 0;
+  margin: 0;
+  color: white;
+  overflow: scroll;
+  text-transform: capitalize;
+  box-shadow: 2px 2px 50px cyan inset;
+}
+p{
+  font-size: 50px;
+}
+/*header*/
+header{
+  background-color: #001838;
+  margin: 0px 0px 30px 0px;
+  width: 100%;
+  height: 230px;
+  border-bottom: 1px solid #001898;
+}
+header h1{
+  font-size: 60px;
+  text-align: center;
+  margin: 0;
+  padding: 10px 0px 30px 0px;
+  animation-name: h1;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  font-family: Times New Roman;
+}
+header h1::first-letter{
+  font-size: 70px;
+}
+header ul{
+  display: flex;
+  gap: 25%;
+  float: left;
+  align-items: center;
+  justify-content: space-between;
+  text-indent: -35%;
+  padding-left: 20%;
+}
+header li{
+  list-style-type: none;
+}
+@keyframes h1{
+  from{
+    color: #001828;
+  }
+  to{
+    text-shadow: 1px 1px 2px #0058e8;
+    color: #0058e8;
+  }
+}
+#cash{
+  font-size: 35px;
+}
+/*navigation*/
+nav a{
+  text-decoration: none;
+  color: #3232dd;
+  font-weight: bolder;
+  font-size: 35px;
+}
+nav a:hover{
+  text-shadow: 1px 1px 2px #3229ff;
+  border-top: 1px solid #3229ff;
+  background-color: rgba(030, 020, 255, 0.15);
+}
+/*section 1*/
+.Bracelet{
+  border: 1px solid #001828;
+  width: 90%;
+  height: 6000px;
+  border-radius: 50px;
+  margin-bottom: 14000px;
+  text-align: center;
+  padding-top: 20px;
+  
+}
+.sec1 h2{
+  text-align: center;
+  text-shadow: 1px 1px 2px white;
+  font-size: 40px;
+}
+.sec1 figcaption{
+  font-weight: bolder;
+  text-indent: 7%;
+  font-size: 30px;
+}
+.Brouge h4{
+  text-indent: 12%;
+  font-weight: bolder;
+  font-size: 30px;
+}
+.Bracelet img{
+  width: 40%;
+  height: 450px;
+  margin: 10% 30% 10% 34%;
+  border: 3px solid #001a48;
+  border-radius: 20%;
+}
+.Brouge{
+  margin-left: 40px;
+  padding: 0;
+  margin-bottom: 20%;
+}
+.b1{
+  width: 140px;
+  height: 60px;
+  font-weight: bold;
+  background-color: Skyblue;
+  border: 2px solid #001828;
+  border-radius: 30px;
+  color: #fff;
+  text-align: center;
+  transition: 0.1s width 0s, 0.2s text-shadow 0.2s, 0.2s color 0s;
+  margin-left: 9%;
+}
+.b1:hover{
+  width: 80px;
+  text-shadow: 2px 2px 2px cyan;
+  font-size: 18px;
+  color: #fff;
+}
+hr{
+  color: #005858;
+}
+/*section 2*/
+.Commentaires img{
+  width: 50px;
+  height: 50px;
+  margin-left: 0px;
+  border: 1px solid #001828;
+  border-radius: 60%;
+}
+.Commentaires figure{
+  margin: 0;
+  font-weight: bold;
+  text-indent: 5px;
+}
+.Commentaires figure p{
+  font-size: 25px;
+}
+/*footer*/
+footer{
+  background-color: #000318;
+  color: white;
+  height: 400px;
+  width: 100%;
+  border-top: 1px solid #003838;
+  padding-top: 100px;
+}
+footer .p1{
+  margin: 0;
+  text-align: center;
+}
+footer .p2{
+  text-align: center;
+  margin: 0;
+}
+
+}
+
+/*Tablette et gros Telephone*/
+@media screen and (min-width: 801px) and (max-width: 1000px){
+  *{
+    box-sizing: border-box;
+  }
+  body{
+  background-color: #001828;
+  padding: 0;
+  margin: 0;
+  color: white;
+  overflow: scroll;
+  text-transform: capitalize;
+  box-shadow: 2px 2px 20px cyan inset;
+}
+/*header*/
+header{
+  background-color: #001838;
+  margin: 0px 0px 30px 0px;
+  width: 100%;
+  height: 180px;
+  border-bottom: 1px solid #001898;
+}
+header h1{
+  font-size: 45px;
+  text-align: center;
+  margin: 0;
+  padding: 10px 0px 30px 0px;
+  animation-name: h1;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  font-family: Times New Roman;
+}
+header h1::first-letter{
+  font-size: 50px;
+}
+header ul{
+  display: flex;
+  gap: 18%;
+  float: left;
+  align-items: center;
+  justify-content: space-between;
+  text-indent: -35%;
+  padding-left: 16%;
+}
+header li{
+  list-style-type: none;
+}
+@keyframes h1{
+  from{
+    color: #001828;
+  }
+  to{
+    text-shadow: 1px 1px 2px #0058e8;
+    color: #0058e8;
+  }
+}
+#cash{
+  font-size: 35px;
+}
+/*navigation*/
+nav a{
+  text-decoration: none;
+  color: #3232dd;
+  font-weight: bolder;
+  font-size: 25px;
+}
+nav a:hover{
+  text-shadow: 1px 1px 2px #3229ff;
+  border-top: 1px solid #3229ff;
+  background-color: rgba(030, 020, 255, 0.15);
+}
+/*section 1*/
+.Bracelet{
+  border: 1px solid #001828;
+  width: 90%;
+  height: 3700px;
+  border-radius: 50px;
+  margin-bottom: 14000px;
+  text-align: center;
+  padding-top: 20px;
+  
+}
+.sec1 h2{
+  text-align: center;
+  text-shadow: 1px 1px 2px white;
+}
+.sec1 figcaption{
+  font-weight: bolder;
+  text-indent: 7%;
+}
+.Brouge h4{
+  text-indent: 12%;
+  font-weight: bolder;
+}
+.Bracelet img{
+  width: 40%;
+  height: 250px;
+  margin: 10% 30% 10% 34%;
+  border: 3px solid #001a48;
+  border-radius: 20%;
+}
+.Brouge{
+  margin-left: 40px;
+  padding: 0;
+  margin-bottom: 20%;
+}
+.b1{
+  width: 70px;
+  height: 30px;
+  font-weight: bold;
+  background-color: Skyblue;
+  border: 2px solid #001828;
+  border-radius: 30px;
+  color: #fff;
+  text-align: center;
+  transition: 0.1s width 0s, 0.2s text-shadow 0.2s, 0.2s color 0s;
+  margin-left: 9%;
+}
+.b1:hover{
+  width: 80px;
+  text-shadow: 2px 2px 2px cyan;
+  font-size: 18px;
+  color: #fff;
+}
+hr{
+  color: #005858;
+}
+/*section 2*/
+.Commentaires img{
+  width: 50px;
+  height: 50px;
+  margin-left: 0px;
+  border: 1px solid #001828;
+  border-radius: 60%;
+}
+.Commentaires figure{
+  margin: 0;
+  font-weight: bold;
+  text-indent: 5px;
+}
+.Commentaires figure p{
+  font-size: 12px;
+}
+/*footer*/
+footer{
+  background-color: #000318;
+  color: white;
+  height: 200px;
+  width: 100%;
+  border-top: 1px solid #003838;
+  padding-top: 100px;
+}
+footer .p1{
+  margin: 0;
+  text-align: center;
+}
+footer .p2{
+  text-align: center;
+  margin: 0;
+}
+}
+/*Autres Telephone portable*/
+@media screen and (min-width: 680px) and (max-width: 800px){
+  *{
+    box-sizing: border-box;
+  }
+  
+  body{
+  background-color: #001828;
+  padding: 0;
+  margin: 0;
+  color: white;
+  overflow: scroll;
+  text-transform: capitalize;
+  box-shadow: 2px 2px 20px cyan inset;
+}
+/*header*/
+header{
+  background-color: #001838;
+  margin: 0px 0px 30px 0px;
+  width: 100%;
+  height: 180px;
+  border-bottom: 1px solid #001898;
+}
+header h1{
+  font-size: 45px;
+  text-align: center;
+  margin: 0;
+  padding: 10px 0px 30px 0px;
+  animation-name: h1;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  font-family: Times New Roman;
+}
+header h1::first-letter{
+  font-size: 50px;
+}
+header ul{
+  display: flex;
+  gap: 18%;
+  float: left;
+  align-items: center;
+  justify-content: space-between;
+  text-indent: -35%;
+  padding-left: 12%;
+}
+header li{
+  list-style-type: none;
+}
+@keyframes h1{
+  from{
+    color: #001828;
+  }
+  to{
+    text-shadow: 1px 1px 2px #0058e8;
+    color: #0058e8;
+  }
+}
+#cash{
+  font-size: 35px;
+}
+/*navigation*/
+nav a{
+  text-decoration: none;
+  color: #3232dd;
+  font-weight: bolder;
+  font-size: 25px;
+}
+nav a:hover{
+  text-shadow: 1px 1px 2px #3229ff;
+  border-top: 1px solid #3229ff;
+  background-color: rgba(030, 020, 255, 0.15);
+}
+/*section 1*/
+.Bracelet{
+  border: 1px solid #001828;
+  width: 90%;
+  height: 3500px;
+  border-radius: 50px;
+  margin-bottom: 6500px;
+  text-align: center;
+  padding-top: 20px;
+  
+}
+.sec1 h2{
+  text-align: center;
+  text-shadow: 1px 1px 2px white;
+}
+.sec1 figcaption{
+  font-weight: bolder;
+  text-indent: 7%;
+}
+.Brouge h4{
+  text-indent: 12%;
+  font-weight: bolder;
+}
+.Bracelet img{
+  width: 40%;
+  height: 250px;
+  margin: 10% 30% 10% 34%;
+  border: 3px solid #001a48;
+  border-radius: 20%;
+}
+.Brouge{
+  margin-left: 40px;
+  padding: 0;
+  margin-bottom: 20%;
+}
+.b1{
+  width: 70px;
+  height: 30px;
+  font-weight: bold;
+  background-color: Skyblue;
+  border: 2px solid #001828;
+  border-radius: 30px;
+  color: #fff;
+  text-align: center;
+  transition: 0.1s width 0s, 0.2s text-shadow 0.2s, 0.2s color 0s;
+  margin-left: 9%;
+}
+.b1:hover{
+  width: 80px;
+  text-shadow: 2px 2px 2px cyan;
+  font-size: 18px;
+  color: #fff;
+}
+hr{
+  color: #005858;
+}
+/*section 2*/
+.Commentaires img{
+  width: 50px;
+  height: 50px;
+  margin-left: 0px;
+  border: 1px solid #001828;
+  border-radius: 60%;
+}
+.Commentaires figure{
+  margin: 0;
+  font-weight: bold;
+  text-indent: 5px;
+}
+.Commentaires figure p{
+  font-size: 12px;
+}
+/*footer*/
+footer{
+  background-color: #000318;
+  color: white;
+  height: 200px;
+  width: 100%;
+  border-top: 1px solid #003838;
+  padding-top: 100px;
+}
+footer .p1{
+  margin: 0;
+  text-align: center;
+}
+footer .p2{
+  text-align: center;
+  margin: 0;
+}
+}
+/*Telephone portable petits*/
+@media screen and (min-width: 361px) and (max-width: 679px){
+
+  body{
+  background-color: #001828;
+  padding: 0;
+  margin: 0;
+  color: white;
+  overflow: scroll;
+  text-transform: capitalize;
+  box-shadow: 2px 2px 20px cyan inset;
+}
+/*header*/
+header{
+  background-color: #001838;
+  margin: 0px 0px 30px 0px;
+  width: 100%;
+  height: 180px;
+  border-bottom: 1px solid #001898;
+}
+header h1{
+  font-size: 45px;
+  text-align: center;
+  margin: 0;
+  padding: 10px 0px 30px 0px;
+  animation-name: h1;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  font-family: Times New Roman;
+}
+header h1::first-letter{
+  font-size: 50px;
+}
+header ul{
+  display: flex;
+  gap: 18%;
+  float: left;
+  align-items: center;
+  justify-content: space-between;
+  text-indent: -35%;
+  padding-left: 7%;
+}
+header li{
+  list-style-type: none;
+}
+@keyframes h1{
+  from{
+    color: #001828;
+  }
+  to{
+    text-shadow: 1px 1px 2px #0058e8;
+    color: #0058e8;
+  }
+}
+#cash{
+  font-size: 35px;
+}
+/*navigation*/
+nav a{
+  text-decoration: none;
+  color: #3232dd;
+  font-weight: bolder;
+  font-size: 25px;
+}
+nav a:hover{
+  text-shadow: 1px 1px 2px #3229ff;
+  border-top: 1px solid #3229ff;
+  background-color: rgba(030, 020, 255, 0.15);
+}
+/*section 1*/
+.Bracelet{
+  border: 1px solid #001828;
+  width: 90%;
+  height: 3500px;
+  border-radius: 50px;
+  margin-bottom: 6500px;
+  text-align: center;
+  padding-top: 20px;
+  
+}
+.sec1 h2{
+  text-align: center;
+  text-shadow: 1px 1px 2px white;
+}
+.sec1 figcaption{
+  font-weight: bolder;
+  text-indent: 7%;
+}
+.Brouge h4{
+  text-indent: 12%;
+  font-weight: bolder;
+}
+.Bracelet img{
+  width: 40%;
+  height: 250px;
+  margin: 10% 30% 10% 34%;
+  border: 3px solid #001a48;
+  border-radius: 20%;
+}
+.Brouge{
+  margin-left: 40px;
+  padding: 0;
+  margin-bottom: 20%;
+}
+.b1{
+  width: 70px;
+  height: 30px;
+  font-weight: bold;
+  background-color: Skyblue;
+  border: 2px solid #001828;
+  border-radius: 30px;
+  color: #fff;
+  text-align: center;
+  transition: 0.1s width 0s, 0.2s text-shadow 0.2s, 0.2s color 0s;
+  margin-left: 9%;
+}
+.b1:hover{
+  width: 80px;
+  text-shadow: 2px 2px 2px cyan;
+  font-size: 18px;
+  color: #fff;
+}
+hr{
+  color: #005858;
+}
+/*Montre*/
+.montre{
+  display: none;
+  width: 40%;
+  height: 250px;
+  margin: 10% 30% 10% 34%;
+  border: 3px solid #001a48;
+  border-radius: 20%;
+}
+/*section 2*/
+.Commentaires img{
+  width: 50px;
+  height: 50px;
+  margin-left: 0px;
+  border: 1px solid #001828;
+  border-radius: 60%;
+}
+.Commentaires figure{
+  margin: 0;
+  font-weight: bold;
+  text-indent: 5px;
+}
+.Commentaires figure p{
+  font-size: 12px;
+}
+/*footer*/
+footer{
+  background-color: #000318;
+  color: white;
+  height: 200px;
+  width: 100%;
+  border-top: 1px solid #003838;
+  padding-top: 100px;
+}
+footer .p1{
+  margin: 0;
+  text-align: center;
+}
+footer .p2{
+  text-align: center;
+  margin: 0;
+}
+
+}
+
+
+
+/*media 360px Ecran Editeur */
+@media screen and (max-width: 360px){
+  *{
+box-sizing: border-box;
+}
+  body{
+  background-color: #001828;
+  padding: 0;
+  margin: 0;
+  color: white;
+  overflow: scroll;
+  text-transform: capitalize;
+  box-shadow: 2px 2px 15px cyan inset;
+}
+/*header*/
+header{
+  background-color: #001838;
+  margin: 0px 0px 30px 0px;
+  padding: 0;
+  width: 100%;
+  height: 150px;
+  border-bottom: 1px solid #001898;
+}
+header h1{
+  font-size: 25px;
+  text-align: center;
+  margin: 0px;
+  padding: 10px 0px 30px 0px;
+  animation-name: h1;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  font-family: Times New Roman;
+}
+header h1::first-letter{
+  font-size: 45px;
+}
+header ul{
+  display: flex;
+  gap: 25px;
+  float: left;
+  align-items: center;
+  justify-content: space-between;
+  text-indent: -35%;
+}
+header li{
+  list-style-type: none;
+}
+@keyframes h1{
+  from{
+    color: #001828;
+  }
+  to{
+    text-shadow: 1px 1px 2px #0058e8;
+    color: #fff;
+  }
+}
+#cash{
+  font-size: 35px;
+}
+/*navigation*/
+nav a{
+  text-decoration: none;
+  color: #fff;
+  font-weight: bolder;
+}
+nav a:hover{
+  text-shadow: 1px 1px 2px #3229ff;
+  border-top: 1px solid #3229ff;
+  background-color: rgba(030, 020, 255, 0.24);
+}
+/*section 1*/
+.Bracelet{
+  border: 1px solid #001828;
+  width: 90%;
+  height: 6000px;
+  margin-bottom: 10000px;
+  border-radius: 50px;
+  margin: 0;
+  text-align: center;
+  padding-top: 20px;
+}
+.sec1 h2{
+  text-decoration: underline;
+  text-align: center;
+  text-shadow: 1px 1px 2px white;
+  font-size: 30px;
+}
+.sec1 figcaption{
+  font-weight: bolder;
+  text-indent: -5px;
+}
+.Brouge h4{
+  text-indent: 12px;
+  font-weight: bolder;
+}
+.Bracelet img{
+  width: 120px;
+  height: 120px;
+  margin: 10% 30% 10% 20%;
+  border: 3px solid #001a48;
+  border-radius: 20%;
+}
+.Brouge{
+  margin-left: 40px;
+  padding: 0;
+}
+.h41{
+  text-decoration: line-through;
+}
+.h411{
+  animation-name: h411;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+}
+@keyframes h411{
+  from{
+    color: #001818;
+  }
+  to{
+    color: white;
+  }
+}
+/*section 2*/
+.Commentaires{
+  margin-bottom: 90px;
+  height: 420px;
+}
+.Commentaires img{
+  width: 50px;
+  height: 50px;
+  margin-left: 0px;
+  border: 1px solid #001828;
+  border-radius: 60%;
+}
+.Commentaires figure{
+  margin: 0;
+  font-weight: bold;
+  text-indent: 5px;
+  
+}
+.Commentaires figure p{
+  font-size: 12px;
+  ;
+}
+.Commentaires figcaption{
+  font-size: 13px;
+}
+summary,details{
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+/*footer*/
+footer{
+  background-color: #000318;
+  color: white;
+  height: 200px;
+  width: 100%;
+  border-top: 1px solid #003838;
+  padding-top: 0;
+  text-shadow: 1px 1px 2px #eee;
+  margin: 0;
+}
+footer .p1{
+  margin: 0;
+  text-align: center;
+}
+footer .p2{
+  text-align: center;
+  margin-top: 5px;
+}
+footer a{
+  text-decoration: none;
+  text-shadow: none;
+  color: red;
+  font-weight: bold;
+  border-top: 2px solid red;
+}
+footer .p3{
+  text-align: center;
+  
+}
+footer audio,source{
+  margin: 20px 0px 0px 25px;
+  color: red;
+}
+footer a{
+  text-indent: 400px;
+}
+
+/*Autres*/
+.b1{
+  width: 70px;
+  height: 30px;
+  font-weight: bold;
+  background-color: Skyblue;
+  border: 2px solid #001828;
+  border-radius: 30px;
+  color: #fff;
+  text-align: center;
+  transition: 0.1s width 0s, 0.2s text-shadow 0.2s, 0.2s color 0s;
+}
+.b1:hover{
+  width: 80px;
+  text-shadow: 2px 2px 2px cyan;
+  font-size: 18px;
+  color: #fff;
+}
+}
+@media screen and (min-width: 0px) and (max-width: 359px){
+  *{
+    display: none;
+  }
+}
